@@ -4,7 +4,7 @@ import react from "@vitejs/plugin-react";
 import { defineConfig } from "vite";
 
 export default defineConfig({
-  base: "/file-explorer-demo/",
+  base: "/spaces/file-explorer-demo/",
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
