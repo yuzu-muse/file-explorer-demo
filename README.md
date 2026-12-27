@@ -2,7 +2,7 @@
 
 A static demo of a Finder-style file explorer: a Places sidebar, folder and file tabs, sortable folder columns, a Get Info inspector, search by name and by content, and viewers for code, markdown, JSON, CSV, images, media and SQLite databases.
 
-Live demo: https://yuzu-muse.github.io/spaces/file-explorer-demo/
+Live demo: https://yuzu-muse.github.io/spaces/file-explorer/
 
 Part of the Yuzu showcase: https://yuzu-muse.github.io/
 
@@ -55,7 +55,7 @@ bun run build
 
 ## Deployment
 
-Pushes to `main` run the build workflow in `.github/workflows/build.yml`. Publication is assembled by the `yuzu-muse.github.io` homepage repository, which builds this source and publishes it at https://yuzu-muse.github.io/spaces/file-explorer-demo/. The Vite base path is `/spaces/file-explorer-demo/`, matching that URL.
+Pushes to `main` run the build workflow in `.github/workflows/build.yml`. Publication is assembled by the `yuzu-muse.github.io` homepage repository, which builds this source and publishes it at https://yuzu-muse.github.io/spaces/file-explorer/. The Vite base path is `/spaces/file-explorer/`, matching that URL.
 
 ## Author
 
